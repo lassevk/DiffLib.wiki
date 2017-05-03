@@ -1,4 +1,4 @@
-`Diff.CalculateSections<T>(...)`
+# `Diff.CalculateSections<T>(...)`
 
 This method calculates what is known as a "diff section", a portion of the two collections
 that either is similar or is not. A section can encompass from zero to N elements on both
