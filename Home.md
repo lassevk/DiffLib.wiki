@@ -4,7 +4,7 @@ This wiki will detail types and their methods, as well as examples of usage expl
 
 Here's a list of the most useful types of the library:
 
-* [`Diff`](Diff Class)
+* [`Diff`](Diff+Class)
 * [`DiffOperation`](Enum_DiffOperation)
 * [`DiffElement<T>`](Struct_DiffElement_OfT)
 * [`IDiffElementAligner<T>`](Interface_IDiffElementAligner_OfT)
